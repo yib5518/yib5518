@@ -1,16 +1,15 @@
-## Hi there 👋
+# 👋 Hi, I'm Inbeom Yeo  
 
-<!--
-**yib5518/yib5518** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💡 I'm a student passionate about **FrontEnd Development**
 
-Here are some ideas to get you started:
+## 🛠 Tech Stack
+- Languages: Java, Kotlin, Python, Dart
+- Frameworks: Spring Boot, Flutter
+- Tools: Git, Docker, AWS  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently learning
+- Operating Systems
+- DevOps & QA Automation
+
+## 📫 Contact
+- Email: 3651471@gmail.com
